@@ -1,10 +1,10 @@
 # Tech-Auto: Vehicle Telemetry Simulator & Load Testing Platform
 
-A recreated MSc portfolio project that simulates vehicle telemetry over TCP, accepts events,
+A project that simulates vehicle telemetry over TCP, accepts events,
 publishes them to Apache Kafka, processes events, stores them in MySQL, and provides load-test
 scripts to explore throughput and reliability.
 
-> This is a reconstructed, similar implementation—not a recovery of the original lost source files.
+
 
 ## Architecture
 
